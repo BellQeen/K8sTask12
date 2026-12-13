@@ -10,6 +10,8 @@ kubectl apply -f https://raw.githubusercontent.com/netology-code/kuber-homeworks
 3. Исправить проблему, описать, что сделано.
 4. Продемонстрировать, что проблема решена.
 
+### Проблема 1
+
 В манифесте указан образ:
 ```
 image: radial/busyboxplus:curl
@@ -25,3 +27,18 @@ schema 1 image manifests are no longer supported
 
 ![alt text](img/image1.png)
 
+![alt text](img/image2.png)
+
+### Проблема 2
+
+![alt text](img/image3.png)
+
+Сервис web-consumer находится в нэймспейсе web, а сервис auth-db — в нэймспейсе data. Короткое DNS имя auth-db не разрешается между разными нэймспейсами.
+
+Правильный адрес сервиса: auth-db.data.svc.cluster.local
+
+После замены старого адреса на корректный в деплойменте ошибка ушла.
+
+![alt text](img/image4.png)
+
+![alt text](img/image5.png)
